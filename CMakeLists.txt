@@ -20,4 +20,5 @@ target_compile_definitions(arduino-framework INTERFACE
         F_CPU=${ARDUINO_F_CPU}
 )
 
+add_subdirectory(libraries/makers-lln-mrw)
 add_subdirectory(libraries/makers-lln-buzzer)
