@@ -1,5 +1,6 @@
 add_executable(makers-lln-mrw-unit-tests
         MethodResultTests.cpp
+        SeverityEnuTests.cpp
 )
 
 target_link_libraries(makers-lln-mrw-unit-tests PRIVATE
