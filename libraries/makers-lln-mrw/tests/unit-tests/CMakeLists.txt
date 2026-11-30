@@ -1,4 +1,5 @@
 add_executable(makers-lln-mrw-unit-tests
+        MethodResultBaseTests.cpp
         MethodResultTests.cpp
         SeverityEnuTests.cpp
 )

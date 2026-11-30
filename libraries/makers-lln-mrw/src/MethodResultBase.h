@@ -36,7 +36,7 @@ namespace makerslln
             /// @return The highest severity, or Ok if empty.
             SeverityEnu severity() const
             {
-                SeverityEnu highest = SeverityEnu::Ok;
+                auto highest = SeverityEnu::Ok;
 
                 for (uint8_t i = 0; i < _notificationCount; ++i)
                 {
